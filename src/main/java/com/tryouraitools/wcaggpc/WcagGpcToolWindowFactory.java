@@ -93,7 +93,7 @@ public final class WcagGpcToolWindowFactory implements ToolWindowFactory, DumbAw
                 "  - Risky overlay widgets (accessiBe, UserWay, AudioEye, EqualWeb)\n" +
                 "  - Tracking pixels missing navigator.globalPrivacyControl / Sec-GPC checks\n\n" +
                 "Opt-in Live Check:\n" +
-                "  - POST einvoice-api.tryouraitools.com/v1/validate/sec-gpc (3 free/day)\n" +
+                "  - POST einvoice-api.tryouraitools.com/v1/validate/sec-gpc (2 free calls/day per IP)\n" +
                 "  - $9 30-Day API Pass: 1,000 live checks, no auto-renew"
         );
         OUTPUT_BY_PROJECT.put(project, output);

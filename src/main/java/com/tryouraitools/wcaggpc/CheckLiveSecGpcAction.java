@@ -36,7 +36,7 @@ public final class CheckLiveSecGpcAction extends AnAction implements DumbAware {
         if (project == null) return;
         String input = Messages.showInputDialog(
                 project,
-                "Enter a public HTTPS URL to audit live Sec-GPC: 1 headers & /.well-known/gpc.json (3 free/day):",
+                "Enter a public HTTPS URL to audit live Sec-GPC: 1 headers & /.well-known/gpc.json (2 free calls/day per IP):",
                 "Live URL Sec-GPC Verification",
                 Messages.getQuestionIcon(),
                 "https://example.com",
@@ -71,12 +71,12 @@ public final class CheckLiveSecGpcAction extends AnAction implements DumbAware {
                         if (code == 402 || code == 429) {
                             WcagGpcToolWindowFactory.updateResults(
                                     project,
-                                    "Free daily limit reached (3/day). Upgrade to $9 30-Day API Pass for 1,000 checks.",
+                                    "Free daily limit reached (2/day per IP). Upgrade to $9 30-Day API Pass for 1,000 checks.",
                                     respBody + "\n\nGet $9 API Pass (no auto-renew): " + WcagGpcAuditor.API_PASS_9_URL
                             );
                             int choice = Messages.showDialog(
                                     project,
-                                    "Free daily live Sec-GPC limit reached (3/day).\nUnlock 1,000 live checks for 30 days with the $9 Starter Pass (no auto-renew, instant PDF/VAT receipt).",
+                                    "Free daily live Sec-GPC limit reached (2/day per IP).\nUnlock 1,000 live checks for 30 days with the $9 Starter Pass (no auto-renew, instant PDF/VAT receipt).",
                                     "Quota Limit Reached",
                                     new String[]{"Get $9 API Pass", "Close"},
                                     0,

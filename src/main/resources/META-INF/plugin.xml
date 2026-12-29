@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.tryouraitools.wcag22-eaa-gpc-compliance-linter</id>
     <name>WCAG 2.2, EAA &amp; GPC Privacy Linter</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/tools/wcag-overlay-risk-gpc-speed-checker/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=wcag_eaa_gpc_jb">Flying Hippo Tech</vendor>
 
     <description><![CDATA[
@@ -18,12 +18,14 @@
 
         <h3>Optional Live URL Sec-GPC Verification &amp; Vault (Creem)</h3>
         <ul>
-            <li><b>Free Live Sandbox</b>: 3 free daily live URL checks against <code>einvoice-api.tryouraitools.com/v1/validate/sec-gpc</code> (public URL only).</li>
-            <li><b>30-Day Compliance API Pass ($9 one-time for 30 days, no auto-renew)</b>: 1,000 live <code>Sec-GPC</code> &amp; <code>gpc.json</code> checks via instant <code>ch_...</code> activation.</li>
+            <li><b>Free Live Sandbox</b>: 2 free calls/day per IP live URL checks against <code>einvoice-api.tryouraitools.com/v1/validate/sec-gpc</code> (public URL only).</li>
+            <li><b>30-Day Solo Pass ($9 one-time for 30 days, zero auto-renew)</b>: 1,000 live <code>Sec-GPC</code> &amp; <code>gpc.json</code> checks via <a href="https://einvoice-api.tryouraitools.com/claim">einvoice-api.tryouraitools.com/claim</a>.</li>
+            <li><b>90-Day Team Pass ($49 one-time, zero auto-renew)</b>: up to 5 devs, 15,000 live checks shared across 5 gateways.</li>
             <li><b>2027 ADA/WCAG &amp; GPC Vault ($39, 40% off with EARLY2027)</b> + <b>Starter Pack ($9)</b>: source remediation vault and templates.</li>
         </ul>
 
-        <p><a href="https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL">Get $9 API Pass (30d, 1,000 checks)</a> |
+        <p><a href="https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL">Get $9 Solo Pass (30d)</a> |
+           <a href="https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce">Get $49 Team Pass (90d, 5 devs)</a> |
            <a href="https://www.creem.io/product/prod_6hElfFz23ep6kLqpktwaxE?discount_code=EARLY2027">DP-14 Vault ($39)</a> |
            <a href="https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX">Starter Pack ($9)</a></p>
         <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
@@ -31,9 +33,10 @@
 
     <change-notes><![CDATA[
         <ul>
+            <li><b>v1.0.1</b>: Aligned live sandbox allowance to 2 free calls/day per IP and added $49 one-time 90d Team Pass (up to 5 devs, 15,000 calls, zero auto-renew) + /claim mcp.json link.</li>
             <li>Initial JetBrains Marketplace release matching Open VSX v1.0.1 ruleset.</li>
             <li>Combined WCAG 2.2 AA, EU EAA overlay detection, and US Sec-GPC opt-out linting with SARIF 2.1.0 export.</li>
-            <li>Optional live URL Sec-GPC check (3 free/day) with 1-step <code>ch_...</code> activation and <code>PasswordSafe</code> key storage.</li>
+            <li>Optional live URL Sec-GPC check (2 free calls/day per IP) with 1-step <code>ch_...</code> activation and <code>PasswordSafe</code> key storage.</li>
         </ul>
     ]]></change-notes>
 
@@ -62,7 +65,7 @@
                     description="Write .wcag-gpc-audit/report.sarif.json and compliance-report.md"/>
             <action id="com.tryouraitools.wcaggpc.CheckLiveSecGpc"
                     class="com.tryouraitools.wcaggpc.CheckLiveSecGpcAction"
-                    text="Verify Live URL Sec-GPC &amp; gpc.json (3 Free/Day)"
+                    text="Verify Live URL Sec-GPC &amp; gpc.json (2 Free/Day)"
                     description="Opt-in live check against einvoice-api.tryouraitools.com/v1/validate/sec-gpc"/>
             <action id="com.tryouraitools.wcaggpc.SaveKey"
                     class="com.tryouraitools.wcaggpc.SaveKeyAction"

@@ -5,7 +5,7 @@ Audit **WCAG 2.2 AA**, **EU European Accessibility Act (EAA)** overlay risks, an
 ## Features
 - **Zero-upload local scanner ($0)**: Detects missing `alt`, unlabeled `<input>`, clickable non-interactive `div/span`, `outline: none` without `:focus-visible`, `<24px` tap targets, third-party overlay scripts (`accessiBe`, `UserWay`, `AudioEye`, `EqualWeb`, `Recite Me`, `MaxAccess`), and tracking pixels missing `navigator.globalPrivacyControl` / `Sec-GPC` guards.
 - **SARIF 2.1.0 & Markdown export**: Writes `.wcag-gpc-audit/report.sarif.json` and `compliance-report.md`.
-- **Opt-in live `Sec-GPC` verification**: Calls `POST https://einvoice-api.tryouraitools.com/v1/validate/sec-gpc` (3 free/day, or 1,000 checks/30d with the `$9` Compliance API Pass via instant `ch_...` activation).
+- **Opt-in live `Sec-GPC` verification**: Calls `POST https://einvoice-api.tryouraitools.com/v1/validate/sec-gpc` (2 free calls/day per IP, or 1,000 checks/30d with the `$9` Compliance API Pass via instant `ch_...` activation).
 
 ## Links
 - Free Web Checker: https://tryouraitools.com/tools/wcag-overlay-risk-gpc-speed-checker/?utm_source=jetbrains&utm_medium=github&utm_campaign=wcag_eaa_gpc_jb
