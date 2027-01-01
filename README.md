@@ -12,3 +12,8 @@ Audit **WCAG 2.2 AA**, **EU European Accessibility Act (EAA)** overlay risks, an
 - 30-Day Compliance API Pass ($9, no auto-renew): https://www.creem.io/product/prod_2yrRHr0OZdowtBmDmryynL
 - 2027 ADA/WCAG & GPC Remediation Vault (DP-14, $39 with `EARLY2027`): https://www.creem.io/product/prod_6hElfFz23ep6kLqpktwaxE?discount_code=EARLY2027
 - 2027 Compliance Starter Pack ($9): https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX
+
+## Companion IDE Editions
+
+- **VS Code Marketplace**: [Install flyinghippo.wcag22-eaa-gpc-compliance-linter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.wcag22-eaa-gpc-compliance-linter)
+- **Open VSX (Cursor / Windsurf / VSCodium)**: [Install flyinghippo.wcag22-eaa-gpc-compliance-linter](https://open-vsx.org/extension/flyinghippo/wcag22-eaa-gpc-compliance-linter)
